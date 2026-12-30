@@ -22,8 +22,9 @@ cd python-project-49
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+### Brain Even
 
+[![asciicast](https://asciinema.org/a/rpBmGvOW81yYYuWL.svg)](https://asciinema.org/a/rpBmGvOW81yYYuWL)
 ---
 
 <details>
