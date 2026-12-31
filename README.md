@@ -33,6 +33,10 @@ https://asciinema.org/a/HIzkYh87aJ2xve8E
 ### Brain GCD
 
 https://asciinema.org/a/TvRidC806eDu5qRR
+
+### Brain Progression
+
+https://asciinema.org/a/F1aX5hdShjVpQof4
 ---
 <details>
 <summary>Автоматические тесты Хекслета</summary>
