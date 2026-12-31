@@ -24,13 +24,16 @@ cd python-project-49
 
 ### Brain Even
 
-[![asciicast](https://asciinema.org/a/rpBmGvOW81yYYuWL.svg)](https://asciinema.org/a/rpBmGvOW81yYYuWL)
+https://asciinema.org/a/rpBmGvOW81yYYuWL
 
 ### Brain Calc
 
-[![asciicast](https://asciinema.org/a/HIzkYh87aJ2xve8E.svg)](https://asciinema.org/a/HIzkYh87aJ2xve8E)
----
+https://asciinema.org/a/HIzkYh87aJ2xve8E
 
+### Brain GCD
+
+https://asciinema.org/a/TvRidC806eDu5qRR
+---
 <details>
 <summary>Автоматические тесты Хекслета</summary>
 
