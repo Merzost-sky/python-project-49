@@ -6,42 +6,78 @@
 
 Учебный проект Хекслета: https://ru.hexlet.io/programs/python
 
-
 ## Стек
 
 - Python
+- uv
+- Ruff
+
+## Минимальные требования
+
+- Python 3.10 или новее
+- uv
 
 ## Установка
 
-<!-- Опишите установку: клонирование, зависимости, переменные окружения -->
+Клонируйте репозиторий:
 
 ```bash
 git clone https://github.com/Merzost-sky/python-project-49.git
 cd python-project-49
 ```
 
+Установите приложение:
+
+```bash
+uv tool install .
+```
+
+После установки игровые команды будут доступны из терминала без `uv run`.
+
 ## Использование
 
 ### Brain Even
 
-https://asciinema.org/a/rpBmGvOW81yYYuWL
+```bash
+brain-even
+```
+
+[![asciicast](https://asciinema.org/a/RsjdWz8vUtKZCCFv.svg)](https://asciinema.org/a/RsjdWz8vUtKZCCFv)
 
 ### Brain Calc
 
-https://asciinema.org/a/HIzkYh87aJ2xve8E
+```bash
+brain-calc
+```
+
+[![asciicast](https://asciinema.org/a/7lZuBaVBPZ0kOd0d.svg)](https://asciinema.org/a/7lZuBaVBPZ0kOd0d)
 
 ### Brain GCD
 
-https://asciinema.org/a/TvRidC806eDu5qRR
+```bash
+brain-gcd
+```
+
+[![asciicast](https://asciinema.org/a/x4V9q7XBRRbr8KP8.svg)](https://asciinema.org/a/x4V9q7XBRRbr8KP8)
 
 ### Brain Progression
 
-https://asciinema.org/a/F1aX5hdShjVpQof4
+```bash
+brain-progression
+```
+
+[![asciicast](https://asciinema.org/a/k2hTyMtvAax6JlRU.svg)](https://asciinema.org/a/k2hTyMtvAax6JlRU)
 
 ### Brain Prime
 
-https://asciinema.org/a/FUOaE1YUYxCtFUBM
+```bash
+brain-prime
+```
+
+[![asciicast](https://asciinema.org/a/XZLNqNJWFn1WSa7b.svg)](https://asciinema.org/a/XZLNqNJWFn1WSa7b)
+
 ---
+
 <details>
 <summary>Автоматические тесты Хекслета</summary>
 

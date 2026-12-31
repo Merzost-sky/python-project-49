@@ -1,11 +1,15 @@
 import random
 
+MIN_NUMBER = 1
+MAX_NUMBER = 100
+FIRST_PRIME_NUMBER = 2
+
 
 def is_prime(number):
-    if number < 2:
+    if number < FIRST_PRIME_NUMBER:
         return False
 
-    for divider in range(2, number):
+    for divider in range(FIRST_PRIME_NUMBER, number):
         if number % divider == 0:
             return False
 
@@ -13,7 +17,7 @@ def is_prime(number):
 
 
 def get_round():
-    number = random.randint(1, 100)
+    number = random.randint(MIN_NUMBER, MAX_NUMBER)
 
     question = str(number)
     correct_answer = 'yes' if is_prime(number) else 'no'
