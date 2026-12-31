@@ -37,6 +37,10 @@ https://asciinema.org/a/TvRidC806eDu5qRR
 ### Brain Progression
 
 https://asciinema.org/a/F1aX5hdShjVpQof4
+
+### Brain Prime
+
+https://asciinema.org/a/FUOaE1YUYxCtFUBM
 ---
 <details>
 <summary>Автоматические тесты Хекслета</summary>
